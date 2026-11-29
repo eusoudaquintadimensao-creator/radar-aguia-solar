@@ -1,1 +1,1 @@
-{"atualizado":"2026-11-29T16:44:34.451Z","segundos":14,"erros":["https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?formato=json: HTTP 304"],"contagem":{"hf":216,"github":249,"releases":45,"nim":30,"feeds":"15/15","ativos":15,"cdi":519,"reguladas":12}}
+{"atualizado":"2026-11-29T17:46:31.278Z","segundos":14,"erros":[],"contagem":{"hf":216,"github":249,"releases":45,"nim":30,"feeds":"15/15","ativos":15,"cdi":519,"reguladas":12}}
