@@ -6,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dados": "node scripts/fetch-data.mjs",
-    "teste": "node scripts/test-engine.mjs"
+    "teste": "node scripts/test-engine.mjs && node scripts/test-pulso.mjs"
   },
   "engines": { "node": ">=20" },
   "dependencies": {

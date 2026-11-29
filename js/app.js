@@ -5,6 +5,7 @@ import { familiaDe, FAMILIAS, RECURSOS, CANAIS_TV } from './catalogo.js';
 import { sentimento } from './sentiment.js';
 import { iniciarSimulador } from './sim.js';
 import { iniciarExtras } from './extras.js';
+import { carregarPulso, renderIniPulso, renderPaginaPulso } from './pulso.js';
 
 export const estado = { nv: null, news: null, mk: null, status: null, reg: null, hist: null, vivo: {}, origem: {} };
 const BLOQ = /\b(bets?|apostas?|apostador\w*|cassinos?|casinos?|tigrinho|bet365|betano|blaze|roleta|jackpot|gambling|sportsbook|loterias?)\b/i;
@@ -56,7 +57,7 @@ function aplicarAoVivoMercado() {
 }
 
 // ---------- roteador ----------
-const PAGINAS = ['inicio', 'nvidia', 'mundo', 'simulador', 'curto', 'riqueza', 'mente', 'fraude', 'plataformas', 'seguranca', 'riscos'];
+const PAGINAS = ['inicio', 'nvidia', 'mundo', 'pulso', 'simulador', 'curto', 'riqueza', 'mente', 'fraude', 'plataformas', 'seguranca', 'riscos'];
 const renderizada = new Set();
 const RENDER = {};
 export function registrar(p, fn) { RENDER[p] = fn; }
@@ -66,8 +67,8 @@ function rota() {
   for (const s of $$('.pagina')) s.hidden = s.dataset.pagina !== p;
   for (const a of $$('.nav-topo a, .nav-baixo a, .menu-mais a')) { if (a.getAttribute('href') === '#' + p) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); }
   const menu = $('#menu-mais'); if (menu?.open) menu.close();
-  document.title = ({ inicio: 'Radar Águia Solar', nvidia: 'IA Gratuita da NVIDIA', mundo: 'Cenário Mundial', simulador: 'Simulador (dinheiro fictício)', curto: 'Curto prazo e prazos', riqueza: 'O que os ricos usam', mente: 'Inteligência emocional', fraude: 'Detector de golpes', plataformas: 'Onde investir com segurança', seguranca: 'Segurança', riscos: 'Avisos e Riscos' })[p] + ' · Radar Águia Solar';
-  if (RENDER[p] && (!renderizada.has(p) || p === 'simulador' || p === 'curto')) { try { RENDER[p](); renderizada.add(p); } catch (e) { console.error('Erro ao montar', p, e); } }
+  document.title = ({ inicio: 'Radar Águia Solar', nvidia: 'IA Gratuita da NVIDIA', mundo: 'Cenário Mundial', pulso: 'Pulso da tecnologia', simulador: 'Simulador (dinheiro fictício)', curto: 'Curto prazo e prazos', riqueza: 'O que os ricos usam', mente: 'Inteligência emocional', fraude: 'Detector de golpes', plataformas: 'Onde investir com segurança', seguranca: 'Segurança', riscos: 'Avisos e Riscos' })[p] + ' · Radar Águia Solar';
+  if (RENDER[p] && (!renderizada.has(p) || p === 'simulador' || p === 'curto' || p === 'pulso')) { try { RENDER[p](); renderizada.add(p); } catch (e) { console.error('Erro ao montar', p, e); } }
   if (location.hash && location.hash !== '#inicio') window.scrollTo({ top: 0 });
 }
 
@@ -113,7 +114,9 @@ registrar('inicio', () => {
     const s = a.brl.slice(-60).map(p => p[1]); const r = s.at(-1) / s.at(-22) - 1;
     mm.append(h('div', { class: 'ativo-mini' }, h('span', {}, a.nome), h('b', {}, id === 'IBOV' ? inteiro(s.at(-1)) + ' pts' : brl(s.at(-1))), h('span', { class: cls(r) }, pct(r) + ' em 1 mês'), sparkline(s)));
   }
+  renderIniPulso(estado);
 });
+registrar('pulso', () => renderPaginaPulso(estado));
 function termometro(el, grande = false) {
   limpar(el); const t = estado.news?.termometro; if (!t) { el.append(h('p', { class: 'vazio' }, 'Sem dados.')); return; }
   const nomes = { mundo: '🌍 Mundo', economia: '💰 Economia', mercados: '📈 Mercados', cripto: '🪙 Cripto', tecnologia: '🤖 Tecnologia' };
@@ -282,8 +285,9 @@ async function iniciar() {
   iniciarSimulador({ estado, registrar, avisoAceito, abrirAviso, rota });
   iniciarExtras({ estado, registrar, avisoAceito, abrirAviso, rota });
   rota();
-  aoVivo().then(() => { montarTicker(); const p = (location.hash || '#inicio').slice(1); if (p === 'inicio' || p === 'nvidia') { renderizada.delete(p); rota(); } });
-  setInterval(async () => { await carregar(); await aoVivo(); montarTicker(); }, 10 * 60 * 1000);
+  aoVivo().then(() => { montarTicker(); const p = (location.hash || '#inicio').slice(1).split('?')[0]; if (p === 'inicio' || p === 'nvidia') { renderizada.delete(p); rota(); } });
+  carregarPulso(estado).then(() => { const p = (location.hash || '#inicio').slice(1).split('?')[0]; if (p === 'inicio' || p === 'pulso') { renderizada.delete(p); rota(); } });
+  setInterval(async () => { await carregar(); await aoVivo(); await carregarPulso(estado); montarTicker(); const p = (location.hash || '#inicio').slice(1).split('?')[0]; if (p === 'inicio' || p === 'pulso') { renderizada.delete(p); rota(); } }, 10 * 60 * 1000);
   if ('serviceWorker' in navigator && location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1') navigator.serviceWorker?.register('sw.js').catch(e => console.warn('SW', e));
 }
 iniciar();

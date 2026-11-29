@@ -20,6 +20,7 @@
   "shortcuts": [
     { "name": "IA NVIDIA", "url": "./#nvidia" },
     { "name": "Cenário Mundial", "url": "./#mundo" },
+    { "name": "Pulso da tecnologia", "url": "./#pulso" },
     { "name": "Simulador", "url": "./#simulador" }
   ]
 }

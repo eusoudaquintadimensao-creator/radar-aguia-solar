@@ -225,3 +225,11 @@ textarea{width:100%;min-height:120px;padding:12px;border-radius:12px;border:1px 
 .num b{font-size:clamp(1.1rem,5.2vw,1.7rem);overflow-wrap:anywhere}
 @media (min-width:980px){.num b{font-size:clamp(1.05rem,1.55vw,1.6rem)}}
 .tab caption{caption-side:bottom;text-align:left;white-space:normal;padding-top:8px}
+
+/* Pulso da tecnologia (Solara Pulso dentro do Radar) */
+.pulso-meta{display:flex;flex-wrap:wrap;gap:6px 12px;font:600 .74rem var(--mono);color:var(--suave);margin-top:4px}
+.pulso-meta b{color:var(--ouro)}
+.pulso-fonte{font:700 .66rem var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ciano)}
+.lista-mini .bloq,.cartao .bloq{color:var(--aviso);font-size:.82rem}
+#pulso-status{margin:4px 4px 0}
+

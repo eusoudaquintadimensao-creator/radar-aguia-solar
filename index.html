@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'sha256-3pRED1tOXas1FXFoPb9TGCjmYe9XQsmO9OV23khV2nY='; img-src 'self' data: https://i.ytimg.com; font-src 'self'; connect-src 'self' https://huggingface.co https://api.github.com https://api.coingecko.com https://economia.awesomeapi.com.br https://api.bcb.gov.br; frame-src https://www.youtube-nocookie.com; worker-src 'self'; manifest-src 'self'; media-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'sha256-3pRED1tOXas1FXFoPb9TGCjmYe9XQsmO9OV23khV2nY='; img-src 'self' data: https://i.ytimg.com; font-src 'self'; connect-src 'self' https://huggingface.co https://api.github.com https://api.coingecko.com https://economia.awesomeapi.com.br https://api.bcb.gov.br https://solara-pulso.conhecimento-solar.workers.dev; frame-src https://www.youtube-nocookie.com; worker-src 'self'; manifest-src 'self'; media-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Radar Águia Solar · IA gratuita da NVIDIA, cenário mundial e simulador</title>
@@ -36,7 +36,7 @@
     <span><b>RADAR</b> ÁGUIA SOLAR<small>Primordial · v1</small></span>
   </a>
   <nav class="nav-topo" aria-label="Menu principal">
-    <a href="#inicio">Início</a><a href="#nvidia">IA NVIDIA</a><a href="#mundo">Cenário Mundial</a><a href="#simulador">Simulador</a><a href="#curto">Curto prazo</a><a href="#riqueza">Riqueza</a><a href="#mente">Mente</a><a href="#fraude">Golpes</a><a href="#plataformas">Onde investir</a><a href="#seguranca">Segurança</a><a href="#riscos" class="lk-risco">⚠ Avisos e Riscos</a>
+    <a href="#inicio">Início</a><a href="#nvidia">IA NVIDIA</a><a href="#mundo">Cenário Mundial</a><a href="#pulso">Pulso</a><a href="#simulador">Simulador</a><a href="#curto">Curto prazo</a><a href="#riqueza">Riqueza</a><a href="#mente">Mente</a><a href="#fraude">Golpes</a><a href="#plataformas">Onde investir</a><a href="#seguranca">Segurança</a><a href="#riscos" class="lk-risco">⚠ Avisos e Riscos</a>
   </nav>
   <div class="vivo" id="vivo" title="Estado dos dados"><i></i><span>conectando…</span></div>
 </header>
@@ -64,7 +64,26 @@
     <article class="vidro"><h2 class="tit">☀ Últimas liberações da NVIDIA</h2><ul class="lista-mini" id="ini-nv"></ul><a class="mais" href="#nvidia">Ver catálogo completo →</a></article>
     <article class="vidro"><h2 class="tit">🦅 Termômetro do mundo</h2><div id="ini-term" class="termos"></div><a class="mais" href="#mundo">Abrir Cenário Mundial →</a></article>
   </div>
+  <article class="vidro" id="ini-pulso-card">
+    <h2 class="tit">☀ Pulso da tecnologia</h2>
+    <p class="nota">O que está bombando agora no GitHub, Hacker News, Hugging Face, Lobsters e DEV — medido ao vivo pelo Solara Pulso, com crescimento real de estrelas.</p>
+    <ul class="lista-mini" id="ini-pulso"><li class="carregando">Buscando o pulso da tecnologia…</li></ul>
+    <div class="cta"><a class="btn ouro-btn" href="#pulso">Abrir o Pulso no Radar</a><a class="btn" href="https://solara-pulso.conhecimento-solar.workers.dev" target="_blank" rel="noopener noreferrer">Abrir o Pulso completo ↗</a></div>
+  </article>
   <article class="vidro"><h2 class="tit">📈 Mercado agora <span class="etq">atrasado · educativo</span></h2><div class="mini-mercado" id="ini-mercado"></div></article>
+</section>
+
+
+<!-- ============ PULSO ============ -->
+<section class="pagina" data-pagina="pulso" aria-labelledby="t-pulso" hidden>
+  <div class="cab-pag"><p class="sobre">SOLARA PULSO · DADOS AO VIVO</p><h1 id="t-pulso">Pulso da <span class="ouro">tecnologia</span></h1>
+  <p class="lead">O olhar da Águia sobre o que está crescendo agora: repositórios em alta no GitHub (ganho <b>real</b> de estrelas) e notícias de Hacker News, Lobsters e DEV. Os números vêm ao vivo do <b>Solara Pulso</b>. Nada aqui é inventado: se a fonte não responder, esta página avisa.</p></div>
+  <p class="nota" id="pulso-status">Carregando o pulso…</p>
+  <div class="duas">
+    <article class="vidro"><h2 class="tit">🚀 Projetos em alta</h2><div class="cartoes" id="pulso-repos"></div></article>
+    <article class="vidro"><h2 class="tit">📰 Notícias de tecnologia</h2><div class="noticias" id="pulso-news"></div></article>
+  </div>
+  <div class="cta"><a class="btn ouro-btn" href="https://solara-pulso.conhecimento-solar.workers.dev" target="_blank" rel="noopener noreferrer">Abrir o Pulso completo ↗</a><a class="btn" href="#inicio">Voltar ao início</a></div>
 </section>
 
 <!-- ============ NVIDIA ============ -->
@@ -279,6 +298,7 @@
     <li><b>Nenhum dinheiro real, nenhuma corretora, nenhuma senha.</b> O app não pede login, cartão, chave de API nem dados bancários. Não há o que roubar.</li>
     <li><b>Política de Segurança de Conteúdo (CSP) rígida:</b> o navegador só executa scripts do próprio site e só conversa com as fontes de dados listadas. Scripts injetados por terceiros são bloqueados.</li>
     <li><b>Sem scripts de terceiros por CDN:</b> as bibliotecas (DOMPurify, Fuse.js, Lightweight Charts) ficam hospedadas no próprio site, com versão fixa e verificadas por hash SHA-384 no repositório.</li>
+    <li><b>Pulso da tecnologia:</b> o Radar só lê um recorte público do Solara Pulso (repositórios e notícias). Textos entram como texto puro, links bloqueados não viram botão, e o Pulso não recebe cookie nem sessão desta visita.</li>
     <li><b>Textos externos higienizados:</b> manchetes e descrições vindas de fora são inseridas como texto puro ou passam pelo DOMPurify. Links só abrem se forem https e em nova aba sem acesso à página (noopener).</li>
     <li><b>HTTPS sempre</b> (GitHub Pages) e <b>upgrade-insecure-requests</b>.</li>
     <li><b>Seus dados ficam no seu aparelho:</b> carteira fictícia e histórico são salvos só no armazenamento local do navegador. Nada é enviado para servidor.</li>
@@ -334,13 +354,13 @@
 
 <footer class="rodape">
   <p class="responsa-mini"><b>⚠ Aviso:</b> conteúdo educativo. O simulador usa <b>dinheiro fictício</b> e <b>não é recomendação de investimento</b>. Não há garantia de retorno; resultados passados não garantem resultados futuros; é possível perder todo o capital. O app não recebe nem movimenta dinheiro. <b>Qualquer decisão de investimento é de total responsabilidade e por conta e risco de cada pessoa. O aplicativo e seus criadores não se responsabilizam por perdas.</b> <a href="#riscos">Avisos e Riscos</a></p>
-  <p class="fontes">Dados: Hugging Face, GitHub, NVIDIA (blog, newsroom, API Catalog), Banco Central (SGS), AwesomeAPI, CoinGecko, Yahoo Finance/Stooq e feeds RSS públicos. Marcas pertencem aos seus donos; app independente, sem ligação com a NVIDIA. <span id="rod-atual"></span></p>
+  <p class="fontes">Dados: Hugging Face, GitHub, NVIDIA (blog, newsroom, API Catalog), Banco Central (SGS), AwesomeAPI, CoinGecko, Yahoo Finance/Stooq, feeds RSS públicos e o recorte ao vivo do Solara Pulso (GitHub, Hacker News, Lobsters e DEV). Marcas pertencem aos seus donos; app independente, sem ligação com a NVIDIA. <span id="rod-atual"></span></p>
 </footer>
 
 <nav class="nav-baixo" aria-label="Menu">
   <a href="#inicio"><span>☀</span>Início</a><a href="#nvidia"><span>◈</span>IA NVIDIA</a><a href="#mundo"><span>◉</span>Mundo</a><a href="#simulador"><span>⟁</span>Simulador</a><a href="#riscos" class="lk-risco"><span>⚠</span>Riscos</a><button type="button" id="btn-mais" aria-haspopup="dialog"><span>☰</span>Mais</button>
 </nav>
-<dialog id="menu-mais" aria-label="Mais seções"><nav class="menu-mais"><a href="#curto">⏱ Curto prazo e prazos</a><a href="#riqueza">💎 O que os ricos usam</a><a href="#mente">🧠 Inteligência emocional</a><a href="#fraude">🚩 Detector de golpes</a><a href="#plataformas">🏛 Onde investir com segurança</a><a href="#seguranca">🛡 Segurança</a><a href="#riscos" class="lk-risco">⚠ Avisos e Riscos</a><button type="button" class="btn" id="fechar-mais">Fechar</button></nav></dialog>
+<dialog id="menu-mais" aria-label="Mais seções"><nav class="menu-mais"><a href="#pulso">☀ Pulso da tecnologia</a><a href="#curto">⏱ Curto prazo e prazos</a><a href="#riqueza">💎 O que os ricos usam</a><a href="#mente">🧠 Inteligência emocional</a><a href="#fraude">🚩 Detector de golpes</a><a href="#plataformas">🏛 Onde investir com segurança</a><a href="#seguranca">🛡 Segurança</a><a href="#riscos" class="lk-risco">⚠ Avisos e Riscos</a><button type="button" class="btn" id="fechar-mais">Fechar</button></nav></dialog>
 
 <dialog id="aviso" aria-labelledby="aviso-t">
   <form method="dialog" class="aviso-caixa" id="aviso-form">
