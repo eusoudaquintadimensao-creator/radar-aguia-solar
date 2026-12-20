@@ -1,1 +1,1 @@
-{"atualizado":"2026-12-20T04:55:09.706Z","segundos":10,"erros":["https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429","https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/1?formato=json: HTTP 304"],"contagem":{"hf":211,"github":250,"releases":45,"nim":33,"feeds":"14/15","ativos":15,"cdi":520,"reguladas":12}}
+{"atualizado":"2026-12-20T12:07:04.251Z","segundos":11,"erros":["https://www.coindesk.com/arc/outboundfeeds/rss/: HTTP 429"],"contagem":{"hf":211,"github":250,"releases":45,"nim":33,"feeds":"14/15","ativos":15,"cdi":520,"reguladas":12}}
