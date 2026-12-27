@@ -23,7 +23,7 @@ t('item no menu Mais', /id="menu-mais"[\s\S]*href="#pulso"/.test(html));
 t('link no menu topo', /nav-topo[\s\S]*href="#pulso"/.test(html));
 t('botão Abrir o Pulso completo', /Abrir o Pulso completo/.test(html) && /https:\/\/solara-pulso\.conhecimento-solar\.workers\.dev/.test(html));
 t('PAGINAS inclui pulso', /PAGINAS = \[[^\]]*['"]pulso['"]/.test(app));
-t('SW ras-v2 e js/pulso.js', /VERSAO = 'ras-v2'/.test(sw) && /js\/pulso\.js/.test(sw));
+t('SW ras-v3 e js/pulso.js', /VERSAO = 'ras-v3'/.test(sw) && /js\/pulso\.js/.test(sw));
 t('API do recorte é /api/resumo', /\/api\/resumo/.test(pulso) && !/innerHTML/.test(pulso));
 t('repos só github.com com filtro', /hostname !== 'github.com'/.test(pulso));
 t('bloqueados não viram link', /nivel === 'bloqueado'/.test(pulso));

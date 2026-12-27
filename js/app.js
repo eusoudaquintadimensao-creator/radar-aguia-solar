@@ -6,6 +6,7 @@ import { sentimento } from './sentiment.js';
 import { iniciarSimulador } from './sim.js';
 import { iniciarExtras } from './extras.js';
 import { carregarPulso, renderIniPulso, renderPaginaPulso } from './pulso.js';
+import { iniciarEscudo } from './escudo.js';
 
 export const estado = { nv: null, news: null, mk: null, status: null, reg: null, hist: null, vivo: {}, origem: {} };
 const BLOQ = /\b(bets?|apostas?|apostador\w*|cassinos?|casinos?|tigrinho|bet365|betano|blaze|roleta|jackpot|gambling|sportsbook|loterias?)\b/i;
@@ -284,6 +285,7 @@ async function iniciar() {
   montarTicker();
   iniciarSimulador({ estado, registrar, avisoAceito, abrirAviso, rota });
   iniciarExtras({ estado, registrar, avisoAceito, abrirAviso, rota });
+  iniciarEscudo();
   rota();
   aoVivo().then(() => { montarTicker(); const p = (location.hash || '#inicio').slice(1).split('?')[0]; if (p === 'inicio' || p === 'nvidia') { renderizada.delete(p); rota(); } });
   carregarPulso(estado).then(() => { const p = (location.hash || '#inicio').slice(1).split('?')[0]; if (p === 'inicio' || p === 'pulso') { renderizada.delete(p); rota(); } });

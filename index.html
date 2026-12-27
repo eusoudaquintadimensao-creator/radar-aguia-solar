@@ -20,7 +20,8 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="preload" href="img/hero-m.webp" as="image" media="(max-width: 760px)">
 <link rel="preload" href="img/hero.webp" as="image" media="(min-width: 761px)">
-<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/app.css?v=2">
+<link rel="stylesheet" href="css/escudo.css?v=2">
 <link rel="modulepreload" href="vendor/purify.es.mjs" integrity="sha384-5vWn8nV9QI3YB+BIUfZOpAnCANDlFNyrOaRGLEUReZV5siTYwY7yoiIGKtoLnqpj">
 <link rel="modulepreload" href="vendor/fuse.min.mjs" integrity="sha384-q0aLEO7RBzlrypvGA6+2CLbdnwCONRgCmmkPYWRTu5isFkLs7tLZshJIZhY5b1Rk">
 <link rel="modulepreload" href="vendor/lightweight-charts.mjs" integrity="sha384-dGaKkYhTZwwBEbLHHV9WqezZktNiaqStktx7XaCcykpT3pNsVp6XD0XdqKci8apk">
@@ -33,7 +34,7 @@
 <header class="topo">
   <a class="marca" href="#inicio" aria-label="Radar Águia Solar, início">
     <img src="img/logo-96.webp" alt="" width="38" height="38">
-    <span><b>RADAR</b> ÁGUIA SOLAR<small>Primordial · v1</small></span>
+    <span><b>RADAR</b> ÁGUIA SOLAR<small>Primordial · v2</small></span>
   </a>
   <nav class="nav-topo" aria-label="Menu principal">
     <a href="#inicio">Início</a><a href="#nvidia">IA NVIDIA</a><a href="#mundo">Cenário Mundial</a><a href="#pulso">Pulso</a><a href="#simulador">Simulador</a><a href="#curto">Curto prazo</a><a href="#riqueza">Riqueza</a><a href="#mente">Mente</a><a href="#fraude">Golpes</a><a href="#plataformas">Onde investir</a><a href="#seguranca">Segurança</a><a href="#riscos" class="lk-risco">⚠ Avisos e Riscos</a>
@@ -59,6 +60,11 @@
       <div class="cta"><a class="btn ouro-btn" href="#nvidia">Ver IAs gratuitas</a><a class="btn" href="#simulador">Abrir simulador</a></div>
     </div>
   </div>
+  <article class="vidro ea-cta-card" id="ini-escudo">
+    <div class="ea-ini-icone" aria-hidden="true"></div>
+    <div><h2>🛡 Escudo Antigolpe &amp; Defesa Digital <span class="etq">novo · v2</span></h2><p>Recebeu uma oferta boa demais, um link estranho ou um "familiar" pedindo Pix? Escaneie o risco de 0 a 100%, veja a matemática das pirâmides e dos jogos e treine para não cair em golpes.</p></div>
+    <div class="cta"><a class="btn ouro-btn" href="#riscos">Abrir o Escudo Antigolpe</a></div>
+  </article>
   <div class="grade-num" id="contadores"></div>
   <div class="duas">
     <article class="vidro"><h2 class="tit">☀ Últimas liberações da NVIDIA</h2><ul class="lista-mini" id="ini-nv"></ul><a class="mais" href="#nvidia">Ver catálogo completo →</a></article>
@@ -323,6 +329,118 @@
 <!-- ============ AVISOS E RISCOS ============ -->
 <section class="pagina texto" data-pagina="riscos" aria-labelledby="t-risco" hidden>
   <div class="cab-pag"><p class="sobre aviso-cor">LEIA COM ATENÇÃO</p><h1 id="t-risco">⚠ Avisos e Riscos</h1></div>
+  <div id="escudo">
+  <div class="ea-hero">
+    <p class="ea-kicker"><span>Tecnologia de ponta · v2</span><span class="ea-live">Escudo ativo</span></p>
+    <h2 data-ea-icone="escudo">Escudo Antigolpe <span class="ouro">&amp; Defesa Digital</span></h2>
+    <p>Golpes na internet — pirâmides, jogos falsos, Pix, WhatsApp clonado, falsos bancos e falsos empregos — fazem milhões de vítimas todos os anos. Aqui você aprende a <b>reconhecer, testar e se proteger</b>, com ferramentas práticas que funcionam no seu aparelho.</p>
+    <div class="ea-nav" aria-label="Partes do Escudo Antigolpe">
+      <button type="button" data-ea-ir="ea-scanner" aria-pressed="true">📡 Scanner 0–100%</button>
+      <button type="button" data-ea-ir="ea-matematica" aria-pressed="false">📐 A Matemática Que Não Mente</button>
+      <button type="button" data-ea-ir="ea-biblioteca" aria-pressed="false">📚 Biblioteca de Defesa</button>
+      <button type="button" data-ea-ir="ea-quiz-sec" aria-pressed="false">🎯 Você Cairia?</button>
+      <button type="button" data-ea-ir="ea-protocolo-sec" aria-pressed="false">🚨 Protocolo 30 min</button>
+    </div>
+  </div>
+
+  <article class="vidro ea-card" id="ea-scanner">
+    <h2 class="tit" data-ea-icone="radar">Scanner Antigolpe em Tempo Real <span class="ea-tag">Analisador 0–100%</span></h2>
+    <p class="nota">Cole a mensagem, a oferta ou o link suspeito e/ou marque os sinais que você percebeu. O Escudo calcula o risco, identifica o tipo de golpe e diz o que fazer agora. Nada sai do seu aparelho.</p>
+    <textarea id="ea-texto" class="ea-texto" rows="5" maxlength="5000" placeholder="Ex.: 'Oi mãe, troquei de número, faz um Pix urgente?' ou 'Lucro garantido de 2% ao dia, indique amigos' ou um link suspeito" aria-label="Mensagem, oferta ou link suspeito"></textarea>
+    <p class="ea-sub">Sinais rápidos de alerta</p>
+    <div class="checklist" id="ea-checks"></div>
+    <div class="cta"><button type="button" class="btn ouro-btn" id="ea-analisar">Escanear risco</button><button type="button" class="btn" id="ea-limpar">Limpar</button></div>
+    <div id="ea-res" aria-live="polite"></div>
+  </article>
+
+  <article class="vidro ea-card" id="ea-matematica">
+    <h2 class="tit" data-ea-icone="piramide">A Matemática Que Não Mente <span class="ea-tag">Simulador</span></h2>
+    <div class="ea-modos" role="tablist" aria-label="Modo do simulador">
+      <button type="button" role="tab" data-ea-modo="piramide" aria-selected="true">Pirâmide financeira</button>
+      <button type="button" role="tab" data-ea-modo="jogos" aria-selected="false">Jogos de azar / "Tigrinho"</button>
+    </div>
+    <div id="ea-modo-piramide">
+      <p class="nota">Numa pirâmide, cada pessoa precisa trazer novas pessoas, que trazem outras. Veja como isso explode e por que a maioria, que está na base, perde.</p>
+      <div class="form-calc">
+        <label class="ea-range">Pessoas recrutadas por nível: <b id="ea-pir-r-val">3</b><input type="range" id="ea-pir-r" min="2" max="6" step="1" value="3"></label>
+        <label>Valor de entrada (R$)<input type="number" id="ea-pir-v" value="500" min="0" step="50" inputmode="decimal"></label>
+      </div>
+      <div class="ea-kpis" id="ea-pir-resumo"></div>
+      <div class="tabela-rol"><table class="tab" id="ea-pir-tab"></table></div>
+      <p id="ea-pir-txt" class="ea-nota"></p>
+    </div>
+    <div id="ea-modo-jogos" hidden>
+      <p class="nota">Todo jogo de azar tem <b>RTP</b> (retorno ao jogador) menor que 100%: no longo prazo, a casa sempre lucra. Simule uma banca fictícia e veja a tendência.</p>
+      <div class="form-calc">
+        <label>Banca inicial (R$, fictícia)<input type="number" id="ea-jg-banca" value="200" min="1" step="10" inputmode="decimal"></label>
+        <label>Aposta por rodada (R$)<input type="number" id="ea-jg-aposta" value="2" min="0.1" step="0.5" inputmode="decimal"></label>
+        <label>Rodadas<input type="number" id="ea-jg-rod" value="300" min="10" max="2000" step="10" inputmode="numeric"></label>
+        <label class="ea-range">RTP da plataforma: <b id="ea-jg-rtp-val">96%</b><input type="range" id="ea-jg-rtp" min="80" max="99" step="1" value="96"></label>
+      </div>
+      <div class="cta"><button type="button" class="btn ouro-btn" id="ea-jg-rodar">Simular de novo</button></div>
+      <div class="ea-kpis" id="ea-jg-resumo"></div>
+      <div class="ea-graf" id="ea-jg-graf"></div>
+      <p class="ea-nota">Linha dourada tracejada: banca inicial. Linhas vermelhas: 12 bancas simuladas ao longo das rodadas.</p>
+      <p id="ea-jg-txt" class="ea-nota"></p>
+      <div class="ea-mitos">
+        <div class="ea-mito"><b>✖ "Horário pagante" e "robô de sinais"</b>Cada rodada é sorteada de forma independente pelo sistema. Não existe horário, robô ou estratégia que mude a vantagem da casa.</div>
+        <div class="ea-mito"><b>✖ Contas demo de influenciadores</b>Vídeos de "ganhos" podem usar saldo de demonstração, edição ou pagamento da própria plataforma. O que aparece não é o resultado real da maioria.</div>
+        <div class="ea-mito"><b>✖ "Taxa para liberar o saque"</b>Se pedem depósito, imposto ou taxa para você sacar, é golpe. Plataformas falsas mostram saldo alto e nunca deixam sacar.</div>
+      </div>
+    </div>
+  </article>
+
+  <article class="vidro ea-card" id="ea-biblioteca">
+    <h2 class="tit" data-ea-icone="livro">Biblioteca Prática de Defesa <span class="ea-tag">Como reconhecer</span></h2>
+    <div class="ea-biblio">
+      <div class="ea-golpe"><h3><em>01</em>Pirâmides e falsos investimentos</h3><dl>
+        <dt>Como aparece</dt><dd>Robôs de cripto, "arbitragem garantida", renda fixa impossível (1% ao dia, 20% ao mês), "trader que opera por você".</dd>
+        <dt>Sinais</dt><dd>Lucro garantido, ganho por indicação, empresa sem registro na CVM, Pix para pessoa física.</dd>
+        <dt>Prepare-se</dt><dd>Se parece bom demais, pare. Consulte a empresa nos sites da CVM e do Banco Central antes de qualquer depósito.</dd></dl></div>
+      <div class="ea-golpe"><h3><em>02</em>Jogos online, cassinos clandestinos e "grupos VIP de sinais"</h3><dl>
+        <dt>Como aparece</dt><dd>"Tigrinho", "bug", "horário pagante", grupos pagos que prometem apostas certas.</dd>
+        <dt>Sinais</dt><dd>Promessa de ganho certo, prints de lucro, pedido de taxa para sacar.</dd>
+        <dt>Prepare-se</dt><dd>A matemática favorece a casa. Não pague por sinais e nunca deposite para liberar saque.</dd></dl></div>
+      <div class="ea-golpe"><h3><em>03</em>Golpe do Pix, WhatsApp clonado e voz clonada por IA</h3><dl>
+        <dt>Como aparece</dt><dd>"Oi, troquei de número", áudio de familiar pedindo dinheiro urgente, pedido de código de verificação.</dd>
+        <dt>Sinais</dt><dd>Número novo, pressa, pedido de segredo, voz parecida mas estranha.</dd>
+        <dt>Prepare-se</dt><dd>Combine uma <b>palavra-chave familiar</b> e confirme por <b>chamada de vídeo</b> no número antigo. Nunca passe código de SMS: ele entrega sua conta.</dd></dl></div>
+      <div class="ea-golpe"><h3><em>04</em>Falso gerente, falsa central 0800, phishing e boleto adulterado</h3><dl>
+        <dt>Como aparece</dt><dd>Ligação sobre "compra suspeita", link para "atualizar dados", boleto com novo código de barras, pedido para instalar aplicativo.</dd>
+        <dt>Sinais</dt><dd>Pedem senha, código ou acesso remoto; mandam link; pressionam.</dd>
+        <dt>Prepare-se</dt><dd>Desligue e ligue você mesmo para o número oficial do verso do cartão ou do app. Confira o beneficiário do boleto antes de pagar.</dd></dl></div>
+      <div class="ea-golpe"><h3><em>05</em>Falso emprego / "curtir vídeos para ganhar"</h3><dl>
+        <dt>Como aparece</dt><dd>Tarefas pagas, avaliação de produtos, renda extra "sem experiência", recrutador no WhatsApp ou Telegram.</dd>
+        <dt>Sinais</dt><dd>Pagam pouco no começo e depois pedem depósitos crescentes para "liberar" tarefas e saques.</dd>
+        <dt>Prepare-se</dt><dd>Trabalho sério paga você; nunca cobra para você trabalhar. Pesquise a empresa e desconfie de vaga sem processo seletivo.</dd></dl></div>
+    </div>
+  </article>
+
+  <article class="vidro ea-card" id="ea-quiz-sec">
+    <h2 class="tit" data-ea-icone="alvo">Treino "Você Cairia?" <span class="ea-tag">Quiz de imunidade</span></h2>
+    <div class="ea-quiz-topo"><span class="ea-badge" id="ea-blindagem">Nível de Blindagem</span><span class="ea-nota" id="ea-quiz-melhor"></span></div>
+    <p class="nota">8 situações reais do dia a dia no Brasil. Escolha o que você faria e veja na hora o gatilho psicológico usado pelo golpista.</p>
+    <div id="ea-quiz"></div>
+  </article>
+
+  <article class="vidro ea-card" id="ea-protocolo-sec">
+    <h2 class="tit" data-ea-icone="sirene">Protocolo de Emergência — Primeiros 30 Minutos <span class="ea-tag">Se já caiu</span></h2>
+    <p class="nota">Se você fez um Pix ou passou dados para um golpista, aja rápido. Marque cada passo; o progresso fica salvo no seu aparelho.</p>
+    <ul class="ea-prot" id="ea-protocolo">
+      <li><label><input type="checkbox"><span><b>1. Acione o MED no app do banco agora.</b> O Mecanismo Especial de Devolução do Pix pode bloquear e devolver valores em caso de fraude. Procure a opção de contestar Pix / MED no app ou ligue para o banco.</span></label></li>
+      <li><label><input type="checkbox"><span><b>2. Registre um Boletim de Ocorrência online</b> na delegacia eletrônica do seu estado e guarde o número.</span></label></li>
+      <li><label><input type="checkbox"><span><b>3. Troque as senhas</b> do banco, do e-mail e do WhatsApp, e <b>ative a verificação em duas etapas (2FA)</b>.</span></label></li>
+      <li><label><input type="checkbox"><span><b>4. Bloqueie cartões</b> e, se instalou algum aplicativo ou deu acesso remoto, desinstale e revise os dispositivos conectados.</span></label></li>
+      <li><label><input type="checkbox"><span><b>5. Se o WhatsApp foi clonado,</b> avise família e amigos por outro canal e peça a reativação com o código de SMS no seu aparelho.</span></label></li>
+      <li><label><input type="checkbox"><span><b>6. Guarde provas:</b> prints das conversas, comprovantes, perfis, telefones, chaves Pix e links.</span></label></li>
+      <li><label><input type="checkbox"><span><b>7. Reclame nos canais oficiais:</b> Banco Central (Registrar reclamação) e Consumidor.gov.br.</span></label></li>
+    </ul>
+    <p class="ea-nota"><span id="ea-prot-prog"></span> · <button type="button" class="btn" id="ea-prot-reset">Recomeçar checklist</button></p>
+    <div class="cta"><a class="btn" href="https://www.bcb.gov.br/meubc" target="_blank" rel="noopener noreferrer">Banco Central · Meu BC ↗</a><a class="btn" href="https://www.consumidor.gov.br/" target="_blank" rel="noopener noreferrer">Consumidor.gov.br ↗</a><a class="btn" href="https://www.gov.br/pt-br/servicos/registrar-boletim-de-ocorrencia" target="_blank" rel="noopener noreferrer">Boletim de ocorrência ↗</a></div>
+    <div class="ea-alerta-2golpe"><b>⚠ Cuidado com o segundo golpe!</b> Depois de uma fraude, aparecem falsos "recuperadores de Pix", "hackers" e perfis que prometem devolver seu dinheiro <b>mediante taxa adiantada</b>. Bancos e autoridades não cobram para recuperar valores. Não pague nada a quem oferece recuperar o golpe.</div>
+  </article>
+  </div>
+
   <div class="responsa" role="note"><b>Qualquer decisão de investimento é de total responsabilidade e por conta e risco de cada pessoa. O aplicativo e seus criadores não se responsabilizam por perdas.</b></div>
   <article class="vidro"><h2 class="tit">O que este app é (e o que não é)</h2><ul class="lista-check alerta">
     <li>É uma ferramenta <b>educativa e de simulação</b>. O simulador usa <b>dinheiro fictício</b>.</li>
@@ -353,6 +471,11 @@
 </main>
 
 <footer class="rodape">
+  <nav class="rodape-links" aria-label="Projetos do ecossistema Sigma cinza">
+    <span class="rotulo">Ecossistema Sigma cinza</span>
+    <a href="https://lourdes.conhecimento-solar.workers.dev/" target="_blank" rel="noopener noreferrer"><i aria-hidden="true">☀</i> Projeto Lourdes <span aria-hidden="true">↗</span></a>
+    <a href="https://solara-social.conhecimento-solar.workers.dev/" target="_blank" rel="noopener noreferrer"><i aria-hidden="true">🤝</i> Lourdes Cuidado <span aria-hidden="true">↗</span></a>
+  </nav>
   <p class="responsa-mini"><b>⚠ Aviso:</b> conteúdo educativo. O simulador usa <b>dinheiro fictício</b> e <b>não é recomendação de investimento</b>. Não há garantia de retorno; resultados passados não garantem resultados futuros; é possível perder todo o capital. O app não recebe nem movimenta dinheiro. <b>Qualquer decisão de investimento é de total responsabilidade e por conta e risco de cada pessoa. O aplicativo e seus criadores não se responsabilizam por perdas.</b> <a href="#riscos">Avisos e Riscos</a></p>
   <p class="fontes">Dados: Hugging Face, GitHub, NVIDIA (blog, newsroom, API Catalog), Banco Central (SGS), AwesomeAPI, CoinGecko, Yahoo Finance/Stooq, feeds RSS públicos e o recorte ao vivo do Solara Pulso (GitHub, Hacker News, Lobsters e DEV). Marcas pertencem aos seus donos; app independente, sem ligação com a NVIDIA. <span id="rod-atual"></span></p>
 </footer>
@@ -360,7 +483,7 @@
 <nav class="nav-baixo" aria-label="Menu">
   <a href="#inicio"><span>☀</span>Início</a><a href="#nvidia"><span>◈</span>IA NVIDIA</a><a href="#mundo"><span>◉</span>Mundo</a><a href="#simulador"><span>⟁</span>Simulador</a><a href="#riscos" class="lk-risco"><span>⚠</span>Riscos</a><button type="button" id="btn-mais" aria-haspopup="dialog"><span>☰</span>Mais</button>
 </nav>
-<dialog id="menu-mais" aria-label="Mais seções"><nav class="menu-mais"><a href="#pulso">☀ Pulso da tecnologia</a><a href="#curto">⏱ Curto prazo e prazos</a><a href="#riqueza">💎 O que os ricos usam</a><a href="#mente">🧠 Inteligência emocional</a><a href="#fraude">🚩 Detector de golpes</a><a href="#plataformas">🏛 Onde investir com segurança</a><a href="#seguranca">🛡 Segurança</a><a href="#riscos" class="lk-risco">⚠ Avisos e Riscos</a><button type="button" class="btn" id="fechar-mais">Fechar</button></nav></dialog>
+<dialog id="menu-mais" aria-label="Mais seções"><nav class="menu-mais"><a href="#pulso">☀ Pulso da tecnologia</a><a href="#curto">⏱ Curto prazo e prazos</a><a href="#riqueza">💎 O que os ricos usam</a><a href="#mente">🧠 Inteligência emocional</a><a href="#riscos">🛡 Escudo Antigolpe</a><a href="#fraude">🚩 Detector de golpes</a><a href="#plataformas">🏛 Onde investir com segurança</a><a href="#seguranca">🛡 Segurança</a><a href="#riscos" class="lk-risco">⚠ Avisos e Riscos</a><button type="button" class="btn" id="fechar-mais">Fechar</button></nav></dialog>
 
 <dialog id="aviso" aria-labelledby="aviso-t">
   <form method="dialog" class="aviso-caixa" id="aviso-form">
